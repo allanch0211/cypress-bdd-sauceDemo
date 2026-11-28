@@ -1,13 +1,14 @@
-import js from "@eslint/js";
-import globals from "globals";
-import pluginCypress from "eslint-plugin-cypress";
-import { defineConfig } from "eslint/config";
+import js from '@eslint/js';
+import globals from 'globals';
+import pluginCypress from 'eslint-plugin-cypress';
+import eslintConfigPrettier from 'eslint-config-prettier';
+import { defineConfig } from 'eslint/config';
 
 export default defineConfig([
   {
-    files: ["**/*.{js,mjs,cjs}"],
+    files: ['**/*.{js,mjs,cjs}'],
     plugins: { js },
-    extends: ["js/recommended"],
+    extends: ['js/recommended'],
     languageOptions: {
       globals: {
         ...globals.browser,
@@ -16,7 +17,8 @@ export default defineConfig([
     },
   },
   {
-    files: ["cypress/**/*.{js,mjs,cjs}"],
+    files: ['cypress/**/*.{js,mjs,cjs}'],
     ...pluginCypress.configs.recommended,
   },
+  eslintConfigPrettier,
 ]);

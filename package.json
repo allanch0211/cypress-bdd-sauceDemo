@@ -1,13 +1,15 @@
 {
-  "name": "cypress-bdd-amazon",
+  "name": "cypress-bdd-saucedemo",
   "version": "1.0.0",
-  "description": "Automação E2E na Amazon com Cypress, BDD e Page Object Model",
+  "description": "Automação E2E no SauceDemo com Cypress, BDD (Cucumber) e Custom Commands",
   "scripts": {
     "cy:open": "cypress open",
     "cy:run": "cypress run",
     "test": "cypress run",
     "lint": "eslint .",
-  "lint:fix": "eslint . --fix"
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "devDependencies": {
     "@badeball/cypress-cucumber-preprocessor": "^28.0.1",
@@ -15,7 +17,9 @@
     "@eslint/js": "^10.0.1",
     "cypress": "^16.0.0",
     "eslint": "^10.15.0",
+    "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-cypress": "^7.1.0",
-    "globals": "^17.14.0"
+    "globals": "^17.14.0",
+    "prettier": "^3.10.1"
   }
 }
