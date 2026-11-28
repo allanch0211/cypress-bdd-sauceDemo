@@ -1,5 +1,7 @@
 # 🧪 Automação E2E — SauceDemo (Cypress + BDD)
 
+![Cypress E2E Tests](https://github.com/allanch0211/cypress-bdd-sauceDemo/actions/workflows/cypress.yml/badge.svg)
+
 Projeto de automação de testes End-to-End (E2E) na aplicação [SauceDemo](https://www.saucedemo.com/), utilizando **Cypress**, **Cucumber (BDD)** e **Custom Commands**, com foco em boas práticas de QA, código limpo e integração contínua.
 
 ---
@@ -124,6 +126,26 @@ A cada `push` ou `pull request`, o **GitHub Actions** executa automaticamente:
 2. Verificação de formatação (`npm run format:check`)
 3. Execução completa dos testes E2E (`npm test`)
 4. Upload do relatório HTML do Cucumber nos **Artifacts** da execução
+
+---
+
+## 📸 Evidências de Execução
+
+### Execução no Cypress — Login (`login.feature`)
+
+![Execução dos testes de Login no Cypress](./docs/cypress-login.png)
+
+### Execução no Cypress — Checkout (`checkout.feature`)
+
+![Execução dos testes de Checkout no Cypress](./docs/cypress-checkout.png)
+
+### Relatório HTML (Cucumber) — Login
+
+![Relatório Cucumber de Login](./docs/cucumber-report-login.png)
+
+### Relatório HTML (Cucumber) — Checkout
+
+![Relatório Cucumber de Checkout](./docs/cucumber-report-checkout.png)
 
 ---
 
