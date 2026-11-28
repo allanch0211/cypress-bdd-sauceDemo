@@ -1,0 +1,14 @@
+{
+  "valido": {
+    "user": "standard_user",
+    "pass": "secret_sauce"
+  },
+  "invalido": {
+    "user": "Allan",
+    "pass": "Christian"
+  },
+  "bloqueado": {
+    "user": "locked_out_user",
+    "pass": "secret_sauce"
+  }
+}
