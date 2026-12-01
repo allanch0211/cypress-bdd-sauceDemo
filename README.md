@@ -41,6 +41,9 @@ cypress-bdd-sauceDemo/
 │   │       └── Login/login.steps.js
 │   └── test-case/                   # Documentação dos casos de teste
 ├── cypress.config.js                # Configuração do Cypress + Cucumber
+├── docs/                            # Evidências e relatório de testes exploratórios
+│   ├── exploratory-testing.md       # Relatório SBTM com 4 sessões e 10 bug reports
+│   └── bugs/                        # Prints destacados dos bugs encontrados
 ├── eslint.config.mjs                # Regras do ESLint
 ├── .prettierrc                      # Regras do Prettier
 └── package.json
@@ -126,6 +129,14 @@ A cada `push` ou `pull request`, o **GitHub Actions** executa automaticamente:
 2. Verificação de formatação (`npm run format:check`)
 3. Execução completa dos testes E2E (`npm test`)
 4. Upload do relatório HTML do Cucumber nos **Artifacts** da execução
+
+---
+
+## 🔍 Testes Exploratórios
+
+Além da automação E2E, foram executadas **4 sessões de testes exploratórios (SBTM)** cobrindo autenticação, catálogo, carrinho e checkout nos perfis `standard_user`, `locked_out_user` e `problem_user`, resultando em **10 bugs documentados** com severidade, passos para reproduzir e evidências visuais.
+
+📄 **[Acesse o Relatório Completo de Testes Exploratórios](./docs/exploratory-testing.md)**
 
 ---
 
